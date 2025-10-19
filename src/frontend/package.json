@@ -1,0 +1,12 @@
+{
+  "name": "aws-security-agentcore-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for AWS Security AgentCore Tools",
+  "scripts": {
+    "build": "echo 'Frontend is a single HTML file - no build needed'",
+    "serve": "python3 -m http.server 8080",
+    "deploy": "python3 deploy_frontend.py"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
