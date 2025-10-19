@@ -1,0 +1,41 @@
+default_agent: server
+agents:
+  server:
+    name: server
+    entrypoint: /persistent/home/ubuntu/workspace/aws-security-agentcore-complete/src/mcp_server/server.py
+    platform: linux/arm64
+    container_runtime: docker
+    source_path: null
+    aws:
+      execution_role: arn:aws:iam::039920874011:role/AmazonBedrockAgentCoreSDKRuntime-us-east-1-b3eacd3343
+      execution_role_auto_create: false
+      account: 039920874011
+      region: us-east-1
+      ecr_repository: 039920874011.dkr.ecr.us-east-1.amazonaws.com/bedrock-agentcore-server
+      ecr_auto_create: false
+      network_configuration:
+        network_mode: PUBLIC
+        network_mode_config: null
+      protocol_configuration:
+        server_protocol: MCP
+      observability:
+        enabled: true
+    bedrock_agentcore:
+      agent_id: server-VlK375Dise
+      agent_arn: arn:aws:bedrock-agentcore:us-east-1:039920874011:runtime/server-VlK375Dise
+      agent_session_id: null
+    codebuild:
+      project_name: bedrock-agentcore-server-builder
+      execution_role: arn:aws:iam::039920874011:role/AmazonBedrockAgentCoreSDKCodeBuild-us-east-1-b3eacd3343
+      source_bucket: bedrock-agentcore-codebuild-sources-039920874011-us-east-1
+    memory:
+      mode: STM_ONLY
+      memory_id: server_mem-AsolUwGJFH
+      memory_arn: arn:aws:bedrock-agentcore:us-east-1:039920874011:memory/server_mem-AsolUwGJFH
+      memory_name: server_mem
+      event_expiry_days: 30
+      first_invoke_memory_check_done: false
+      was_created_by_toolkit: false
+    authorizer_configuration: null
+    request_header_configuration: null
+    oauth_configuration: null

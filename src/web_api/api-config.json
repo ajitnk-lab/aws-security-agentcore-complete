@@ -1,0 +1,9 @@
+{
+  "function_name": "SecurityWebAPILambda",
+  "lambda_arn": "arn:aws:lambda:us-east-1:039920874011:function:SecurityWebAPILambda",
+  "agent_id": "G0XCQGFBOA",
+  "alias_id": "G9CPSC8W3W",
+  "region": "us-east-1",
+  "api_id": "aecstvj5pg",
+  "invoke_url": "https://aecstvj5pg.execute-api.us-east-1.amazonaws.com/prod"
+}

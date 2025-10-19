@@ -1,0 +1,6 @@
+{
+  "bucket_name": "aws-security-agentcore-frontend-67a89eaf",
+  "website_url": "http://aws-security-agentcore-frontend-67a89eaf.s3-website-us-east-1.amazonaws.com",
+  "api_url": "https://aecstvj5pg.execute-api.us-east-1.amazonaws.com/prod",
+  "region": "us-east-1"
+}

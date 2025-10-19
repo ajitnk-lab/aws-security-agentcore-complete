@@ -1,0 +1,9 @@
+{
+  "user_pool_id": "us-east-1_ajida8xNI",
+  "user_pool_domain": "security-agentcore-1760863926",
+  "client_id": "33tqb5oph4grli0qmlb7mmsrek",
+  "client_secret": "14g01d2ujvhj0venfiilm09pneoi0a4rdc33chbrjcm2fpbs43bf",
+  "token_endpoint": "https://security-agentcore-1760863926.auth.us-east-1.amazoncognito.com/oauth2/token",
+  "scope": "gateway-resource-server/invoke",
+  "grant_type": "client_credentials"
+}
